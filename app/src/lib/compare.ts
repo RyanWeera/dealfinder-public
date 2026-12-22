@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import registry from "@/data/retailers.json";
 import { resolveUrl, searchRetailer, verifyListing, type ResolvedPage } from "./adapters";
@@ -87,7 +87,9 @@ function recordHistory(key: string, quotes: Quote[]) {
     for (const q of quotes) arr.push({ t, r: q.retailerId, p: q.listing.priceAud });
     h[key] = arr.slice(-2000);
     mkdirSync(dirname(HIST), { recursive: true });
-    writeFileSync(HIST, JSON.stringify(h));
+    // written beside it first, so a stop halfway cannot leave a damaged file
+    writeFileSync(HIST + ".part", JSON.stringify(h));
+    renameSync(HIST + ".part", HIST);
     const ps = h[key].map((x) => x.p);
     return { lowestSeenAud: Math.min(...ps), samples: ps.length };
   } catch {
