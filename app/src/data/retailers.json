@@ -1,0 +1,2893 @@
+[
+ {
+  "id": "jbhifi",
+  "name": "JB Hi-Fi",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.jbhifi.com.au",
+  "searchUrl": "https://www.jbhifi.com.au/search?query={q}",
+  "adapter": "shopify",
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "extended_warranty",
+    "label": "Extra Care",
+    "estValueAud": 199
+   },
+   {
+    "type": "loyalty",
+    "program": "JB Perks",
+    "rate": 0.01,
+    "label": "JB Perks"
+   },
+   {
+    "type": "cashback",
+    "program": "Cashrewards",
+    "rate": 0.02,
+    "label": "Cashrewards (typical rate, check portal)"
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Matches advertised price of identical in-stock item from Australian retailers (match, not beat)",
+   "verified": false,
+   "conditions": "Identical model, in stock, AU retailer, online or in-store",
+   "url": "https://www.jbhifi.com.au"
+  },
+  "giftCard": {
+   "pct": 0.05,
+   "note": "Discounted JB gift cards appear periodically (supermarkets/Prezzee), not always available"
+  }
+ },
+ {
+  "id": "harveynorman",
+  "name": "Harvey Norman",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.harveynorman.com.au",
+  "searchUrl": "https://www.harveynorman.com.au/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "extended_warranty",
+    "label": "Extended warranty",
+    "estValueAud": 150
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match - franchisee discretion, varies by store",
+   "verified": false,
+   "conditions": "Store-by-store; ask for the manager"
+  }
+ },
+ {
+  "id": "domayne",
+  "name": "Domayne",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.domayne.com.au",
+  "searchUrl": "https://www.domayne.com.au/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "extended_warranty",
+    "label": "Extended warranty",
+    "estValueAud": 150
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match - Harvey Norman group, franchisee discretion",
+   "verified": false
+  }
+ },
+ {
+  "id": "goodguys",
+  "name": "The Good Guys",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.thegoodguys.com.au",
+  "searchUrl": "https://www.thegoodguys.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "service",
+    "label": "Gold Service Extras",
+    "estValueAud": 0
+   }
+  ],
+  "priceMatch": {
+   "kind": "beat",
+   "percent": 5,
+   "summary": "Price beat - beats competitor price by 5%",
+   "verified": false,
+   "conditions": "Identical item, AU retailer, in stock; clearance/marketplace sellers excluded",
+   "url": "https://www.thegoodguys.com.au"
+  },
+  "giftCard": {
+   "pct": 0.05,
+   "note": "Occasionally discounted gift cards"
+  }
+ },
+ {
+  "id": "officeworks",
+  "name": "Officeworks",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.officeworks.com.au",
+  "searchUrl": "https://www.officeworks.com.au/shop/SearchResultsView?searchTerm={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "cashback",
+    "program": "Cashrewards",
+    "rate": 0.01,
+    "label": "Cashrewards (typical rate, check portal)"
+   }
+  ],
+  "priceMatch": {
+   "kind": "beat",
+   "percent": 5,
+   "summary": "Price Beat Guarantee - beats competitor price by 5%",
+   "verified": false,
+   "conditions": "Identical item in stock at an AU retailer; clearance/marketplace excluded",
+   "url": "https://www.officeworks.com.au"
+  },
+  "giftCard": {
+   "pct": 0.05,
+   "note": "Occasionally discounted gift cards"
+  }
+ },
+ {
+  "id": "binglee",
+  "name": "Bing Lee",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.binglee.com.au",
+  "searchUrl": "https://www.binglee.com.au/search?q={q}",
+  "adapter": "page",
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "extended_warranty",
+    "label": "Extended warranty",
+    "estValueAud": 150
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on identical items",
+   "verified": false,
+   "conditions": "Store discretion"
+  }
+ },
+ {
+  "id": "bigw",
+  "name": "Big W",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.bigw.com.au",
+  "searchUrl": "https://www.bigw.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "loyalty",
+    "program": "Everyday Rewards",
+    "rate": 0.01,
+    "label": "Everyday Rewards"
+   }
+  ],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "kmart",
+  "name": "Kmart",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.kmart.com.au",
+  "searchUrl": "https://www.kmart.com.au/search/?searchTerm={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "loyalty",
+    "program": "Flybuys",
+    "rate": 0.01,
+    "label": "Flybuys"
+   }
+  ],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Kmart does not price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "target",
+  "name": "Target",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.target.com.au",
+  "searchUrl": "https://www.target.com.au/search?text={q}",
+  "adapter": "page",
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "loyalty",
+    "program": "Flybuys",
+    "rate": 0.01,
+    "label": "Flybuys"
+   }
+  ],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "scorptec",
+  "name": "Scorptec",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.scorptec.com.au",
+  "searchUrl": "https://www.scorptec.com.au/search/go?w={q}",
+  "adapter": "scorptec",
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "cashback",
+    "program": "Cashrewards",
+    "rate": 0.01,
+    "label": "Cashrewards (typical rate, check portal)"
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request with competitor proof",
+   "verified": false,
+   "conditions": "Case by case; AU retailer, in stock"
+  }
+ },
+ {
+  "id": "umart",
+  "name": "Umart",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.umart.com.au",
+  "searchUrl": "https://www.umart.com.au/search.html?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false,
+   "conditions": "Case by case"
+  }
+ },
+ {
+  "id": "computeralliance",
+  "name": "Computer Alliance",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.computeralliance.com.au",
+  "searchUrl": "https://www.computeralliance.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false
+  }
+ },
+ {
+  "id": "mwave",
+  "name": "Mwave",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.mwave.com.au",
+  "searchUrl": "https://www.mwave.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false,
+   "conditions": "Case by case"
+  }
+ },
+ {
+  "id": "pccg",
+  "name": "PC Case Gear",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.pccasegear.com",
+  "searchUrl": "https://www.pccasegear.com/search?query={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false
+  }
+ },
+ {
+  "id": "jw",
+  "name": "JW Computers",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.jw.com.au",
+  "searchUrl": "https://www.jw.com.au/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "centrecom",
+  "name": "Centre Com",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.centrecom.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Acentrecom.com.au+{q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false
+  }
+ },
+ {
+  "id": "wireless1",
+  "name": "Wireless 1",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.wireless1.com.au",
+  "searchUrl": "https://www.wireless1.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "ple",
+  "name": "PLE Computers",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.ple.com.au",
+  "searchUrl": "https://www.ple.com.au/Search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on request",
+   "verified": false
+  }
+ },
+ {
+  "id": "amazonau",
+  "name": "Amazon AU",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.amazon.com.au",
+  "searchUrl": "https://www.amazon.com.au/s?k={q}",
+  "adapter": "amazon",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Amazon does not price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "ebayau",
+  "name": "eBay AU",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.ebay.com.au",
+  "searchUrl": "https://www.ebay.com.au/sch/i.html?_nkw={q}&LH_ItemCondition=1000",
+  "adapter": "ebay",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Marketplace - no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "catch",
+  "name": "Catch",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.catch.com.au",
+  "searchUrl": "https://www.catch.com.au/search?query={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Marketplace - no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "kogan",
+  "name": "Kogan",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.kogan.com",
+  "searchUrl": "https://www.kogan.com/au/shop/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Kogan does not price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "dicksmith",
+  "name": "Dick Smith",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.dicksmith.com.au",
+  "searchUrl": "https://www.dicksmith.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "mightyape",
+  "name": "Mighty Ape",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.mightyape.com.au",
+  "searchUrl": "https://www.mightyape.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "mydeal",
+  "name": "MyDeal",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.mydeal.com.au",
+  "searchUrl": "https://www.mydeal.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Marketplace - no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "temu",
+  "name": "Temu",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.temu.com",
+  "searchUrl": "https://www.temu.com/au/search_result.html?search_key={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 90,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "aliexpress",
+  "name": "AliExpress",
+  "tier": "T2",
+  "country": "AU",
+  "domain": "www.aliexpress.com",
+  "searchUrl": "https://www.aliexpress.com/wholesale?SearchText={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "amazonus",
+  "name": "Amazon US",
+  "tier": "T3",
+  "country": "US",
+  "domain": "www.amazon.com",
+  "searchUrl": "https://www.amazon.com/s?k={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 0,
+  "shipping": {
+   "assumedAud": 60,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  },
+  "intl": true
+ },
+ {
+  "id": "bhphoto",
+  "name": "B&H",
+  "tier": "T3",
+  "country": "US",
+  "domain": "www.bhphotovideo.com",
+  "searchUrl": "https://www.bhphotovideo.com/c/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 0,
+  "shipping": {
+   "assumedAud": 60,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  },
+  "intl": true
+ },
+ {
+  "id": "adorama",
+  "name": "Adorama",
+  "tier": "T3",
+  "country": "US",
+  "domain": "www.adorama.com",
+  "searchUrl": "https://www.adorama.com/l/?searchinfo={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 0,
+  "shipping": {
+   "assumedAud": 60,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  },
+  "intl": true
+ },
+ {
+  "id": "newegg",
+  "name": "Newegg",
+  "tier": "T3",
+  "country": "US",
+  "domain": "www.newegg.com",
+  "searchUrl": "https://www.newegg.com/p/pl?d={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 0,
+  "shipping": {
+   "assumedAud": 60,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  },
+  "intl": true
+ },
+ {
+  "id": "bestbuy",
+  "name": "Best Buy (via forwarder)",
+  "tier": "T3",
+  "country": "US",
+  "domain": "www.bestbuy.com",
+  "searchUrl": "https://www.bestbuy.com/site/searchpage.jsp?st={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 0,
+  "shipping": {
+   "assumedAud": 80,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  },
+  "intl": true
+ },
+ {
+  "id": "acer",
+  "name": "Acer Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "store.acer.com",
+  "searchUrl": "https://store.acer.com/en-au/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "allphones",
+  "name": "Allphones",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.allphones.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aallphones.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "apple",
+  "name": "Apple Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.apple.com",
+  "searchUrl": "https://www.apple.com/au/search/{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "appliancesonline",
+  "name": "Appliances Online",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.appliancesonline.com.au",
+  "searchUrl": "https://www.appliancesonline.com.au/search/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "asusstore",
+  "name": "ASUS Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "au.store.asus.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Aau.store.asus.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "austin",
+  "name": "Austin Computers",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.austin.net.au",
+  "searchUrl": "https://www.austin.net.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "betta",
+  "name": "Betta Electrical",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.betta.com.au",
+  "searchUrl": "https://www.betta.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "bose",
+  "name": "Bose AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.bose.com.au",
+  "searchUrl": "https://www.bose.com.au/en_au/search.html?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "bunnings",
+  "name": "Bunnings",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.bunnings.com.au",
+  "searchUrl": "https://www.bunnings.com.au/search/products?q={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "camerahouse",
+  "name": "Camera House",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.camerahouse.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Acamerahouse.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "camerapro",
+  "name": "CameraPro",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.camerapro.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Acamerapro.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "canon",
+  "name": "Canon AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.canon.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Acanon.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "coles",
+  "name": "Coles",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.coles.com.au",
+  "searchUrl": "https://www.coles.com.au/search/products?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "corsair",
+  "name": "Corsair AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.corsair.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Acorsair.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "costco",
+  "name": "Costco AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.costco.com.au",
+  "searchUrl": "https://www.costco.com.au/search?text={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "crucial",
+  "name": "Crucial AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.crucial.com",
+  "searchUrl": "https://www.crucial.com/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "davidjones",
+  "name": "David Jones",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.davidjones.com",
+  "searchUrl": "https://www.davidjones.com/search?q={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "dell",
+  "name": "Dell AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.dell.com",
+  "searchUrl": "https://www.dell.com/en-au/search/{q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "digidirect",
+  "name": "Digidirect",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.digidirect.com.au",
+  "searchUrl": "https://www.digidirect.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "dji",
+  "name": "DJI Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "store.dji.com",
+  "searchUrl": "https://store.dji.com/au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "dyson",
+  "name": "Dyson AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.dyson.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Adyson.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "ebgames",
+  "name": "EB Games",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.ebgames.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aebgames.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "evatech",
+  "name": "Evatech",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.evatech.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aevatech.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "fitbit",
+  "name": "Fitbit AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.fitbit.com",
+  "searchUrl": "https://www.fitbit.com/global/au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "fujifilm",
+  "name": "Fujifilm AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "fujifilm-x.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Afujifilm-x.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "gamesmen",
+  "name": "Gamesmen",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.gamesmen.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Agamesmen.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "gametraders",
+  "name": "Game Traders",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.gametraders.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Agametraders.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "garmin",
+  "name": "Garmin AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.garmin.com",
+  "searchUrl": "https://www.garmin.com/en-AU/search/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "googlestore",
+  "name": "Google Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "store.google.com",
+  "searchUrl": "https://store.google.com/au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "gopro",
+  "name": "GoPro AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "gopro.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Agopro.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "hisense",
+  "name": "Hisense AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "hisense.com.au",
+  "searchUrl": "https://hisense.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "hp",
+  "name": "HP AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.hp.com",
+  "searchUrl": "https://www.hp.com/au-en/search.html#qt={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "itechworld",
+  "name": "iTechworld",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.itechworld.com.au",
+  "searchUrl": "https://www.itechworld.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "jbl",
+  "name": "JBL AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.jbl.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Ajbl.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "joycemayne",
+  "name": "Joyce Mayne",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.joycemayne.com.au",
+  "searchUrl": "https://www.joycemayne.com.au/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "kingston",
+  "name": "Kingston AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.kingston.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Akingston.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "lenovo",
+  "name": "Lenovo AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.lenovo.com",
+  "searchUrl": "https://www.lenovo.com/au/en/search?text={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "lg",
+  "name": "LG AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.lg.com",
+  "searchUrl": "https://www.lg.com/au/search/?search={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "logitech",
+  "name": "Logitech AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.logitech.com",
+  "searchUrl": "https://www.logitech.com/en-au/search.html?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "megabuy",
+  "name": "Megabuy",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.megabuy.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Amegabuy.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "michaels",
+  "name": "Michaels Camera",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.michaels.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Amichaels.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft Store AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.microsoft.com",
+  "searchUrl": "https://www.microsoft.com/en-au/search/shop/devices?q={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "mobileciti",
+  "name": "Mobileciti",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.mobileciti.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Amobileciti.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "msi",
+  "name": "MSI AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "au.msi.com",
+  "searchUrl": "https://au.msi.com/search/{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "msy",
+  "name": "MSY Technology",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.msy.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Amsy.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "myer",
+  "name": "Myer",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.myer.com.au",
+  "searchUrl": "https://www.myer.com.au/search?query={q}",
+  "adapter": "page",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "netgear",
+  "name": "NETGEAR AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.netgear.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Anetgear.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "netplus",
+  "name": "Netplus",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.netplus.com.au",
+  "searchUrl": "https://www.netplus.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "nextbyte",
+  "name": "Next Byte",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.nextbyte.com.au",
+  "searchUrl": "https://www.nextbyte.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "nikon",
+  "name": "Nikon AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.nikon.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Anikon.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "nintendo",
+  "name": "Nintendo AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.nintendo.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Anintendo.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "nothing",
+  "name": "Nothing AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "au.nothing.tech",
+  "searchUrl": "https://au.nothing.tech/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "officeproducts",
+  "name": "Office Products Depot",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.opd.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aopd.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "oppo",
+  "name": "OPPO AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.oppo.com",
+  "searchUrl": "https://www.oppo.com/au/search/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "optus",
+  "name": "Optus",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.optus.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aoptus.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "panasonic",
+  "name": "Panasonic AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "shop.panasonic.com",
+  "searchUrl": "https://shop.panasonic.com/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "pcbyte",
+  "name": "PCByte",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.pcbyte.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Apcbyte.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "philips",
+  "name": "Philips AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.philips.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aphilips.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "phonebot",
+  "name": "Phonebot",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.phonebot.com.au",
+  "searchUrl": "https://www.phonebot.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "pixelalley",
+  "name": "Pixel Alley",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.pixelalley.com.au",
+  "searchUrl": "https://www.pixelalley.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation Direct AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "direct.playstation.com",
+  "searchUrl": "https://www.google.com/search?q=site%3Adirect.playstation.com+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "razer",
+  "name": "Razer AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.razer.com",
+  "searchUrl": "https://www.razer.com/au-en/catalogsearch/result/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "retravision",
+  "name": "Retravision",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.retravision.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Aretravision.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.samsung.com",
+  "searchUrl": "https://www.samsung.com/au/search/?searchvalue={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "sandisk",
+  "name": "SanDisk AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "shop.sandisk.com",
+  "searchUrl": "https://shop.sandisk.com/en-au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "shoppingexpress",
+  "name": "Shopping Express",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.shoppingexpress.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Ashoppingexpress.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "skycomp",
+  "name": "Skycomp",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.skycomp.com.au",
+  "searchUrl": "https://www.skycomp.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "sonos",
+  "name": "Sonos AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.sonos.com",
+  "searchUrl": "https://www.sonos.com/en-au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "sony",
+  "name": "Sony AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.sony.com.au",
+  "searchUrl": "https://www.sony.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "techbuy",
+  "name": "Techbuy",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.techbuy.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Atechbuy.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "techfast",
+  "name": "TechFast",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.techfast.com.au",
+  "searchUrl": "https://www.techfast.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "teds",
+  "name": "Ted's Cameras",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.teds.com.au",
+  "searchUrl": "https://www.teds.com.au/search?q={q}",
+  "adapter": "shopify",
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "telechoice",
+  "name": "Telechoice",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.telechoice.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Atelechoice.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "telstra",
+  "name": "Telstra",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.telstra.com.au",
+  "searchUrl": "https://www.telstra.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "tplink",
+  "name": "TP-Link AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.tp-link.com",
+  "searchUrl": "https://www.tp-link.com/au/search/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "ubiquiti",
+  "name": "Ubiquiti AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "store.ui.com",
+  "searchUrl": "https://store.ui.com/au/en/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "videopro",
+  "name": "VideoPro",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.videopro.com.au",
+  "searchUrl": "https://www.google.com/search?q=site%3Avideopro.com.au+{q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "vodafone",
+  "name": "Vodafone AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.vodafone.com.au",
+  "searchUrl": "https://www.vodafone.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "westerndigital",
+  "name": "Western Digital AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.westerndigital.com",
+  "searchUrl": "https://www.westerndigital.com/en-au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "woolworths",
+  "name": "Woolworths",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.woolworths.com.au",
+  "searchUrl": "https://www.woolworths.com.au/shop/search/products?searchTerm={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "xiaomi",
+  "name": "Xiaomi AU",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.mi.com",
+  "searchUrl": "https://www.mi.com/au/search?keyword={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "theiconic",
+  "name": "The Iconic",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.theiconic.com.au",
+  "searchUrl": "https://www.theiconic.com.au/catalog/?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 10,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  }
+ },
+ {
+  "id": "rebel",
+  "name": "rebel",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.rebelsport.com.au",
+  "searchUrl": "https://www.rebelsport.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "loyalty",
+    "program": "Rebel Active",
+    "rate": 0.02,
+    "label": "Rebel Active"
+   }
+  ],
+  "priceMatch": {
+   "kind": "match",
+   "percent": 0,
+   "summary": "Price match on identical in-stock items from AU retailers",
+   "verified": false
+  }
+ },
+ {
+  "id": "chemistwarehouse",
+  "name": "Chemist Warehouse",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.chemistwarehouse.com.au",
+  "searchUrl": "https://www.chemistwarehouse.com.au/search?searchtext={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  }
+ },
+ {
+  "id": "priceline",
+  "name": "Priceline",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.priceline.com.au",
+  "searchUrl": "https://www.priceline.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [
+   {
+    "type": "loyalty",
+    "program": "Sister Club",
+    "rate": 0.01,
+    "label": "Sister Club"
+   }
+  ],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "nike",
+  "name": "Nike",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.nike.com",
+  "searchUrl": "https://www.nike.com/au/w?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Brand store: no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "adidas",
+  "name": "adidas",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.adidas.com.au",
+  "searchUrl": "https://www.adidas.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Brand store: no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "platypus",
+  "name": "Platypus Shoes",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.platypusshoes.com.au",
+  "searchUrl": "https://www.platypusshoes.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  }
+ },
+ {
+  "id": "hype",
+  "name": "Hype DC",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.hypedc.com",
+  "searchUrl": "https://www.hypedc.com/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "No published price-match policy",
+   "verified": false
+  }
+ },
+ {
+  "id": "anaconda",
+  "name": "Anaconda",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.anaconda.com.au",
+  "searchUrl": "https://www.anaconda.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "spotlight",
+  "name": "Spotlight",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.spotlightstores.com",
+  "searchUrl": "https://www.spotlightstores.com/search?q={q}",
+  "adapter": null,
+  "pickup": true,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 0,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ },
+ {
+  "id": "brother",
+  "name": "Brother Australia",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.brother.com.au",
+  "searchUrl": "https://www.brother.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Brand store: no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "epson",
+  "name": "Epson Australia",
+  "tier": "T1",
+  "country": "AU",
+  "domain": "www.epson.com.au",
+  "searchUrl": "https://www.epson.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "none",
+   "percent": 0,
+   "summary": "Brand store: no price match",
+   "verified": false
+  }
+ },
+ {
+  "id": "inkonline",
+  "name": "Ink Station",
+  "tier": "T1S",
+  "country": "AU",
+  "domain": "www.inkstation.com.au",
+  "searchUrl": "https://www.inkstation.com.au/search?q={q}",
+  "adapter": null,
+  "pickup": false,
+  "returnDays": 30,
+  "shipping": {
+   "assumedAud": 15,
+   "known": false
+  },
+  "perks": [],
+  "priceMatch": {
+   "kind": "unknown",
+   "percent": 0,
+   "summary": "Policy not confirmed - ask in store or check site",
+   "verified": false
+  }
+ }
+]

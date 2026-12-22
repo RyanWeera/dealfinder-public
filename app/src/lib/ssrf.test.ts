@@ -28,10 +28,12 @@ test("public IPv4 is allowed, including addresses next to private ranges", () =>
 });
 
 test("IPv6 loopback and unique-local are refused, in every spelling", () => {
-  for (const ip of ["::1", "[::1]", "::", "fc00::1", "fd12:3456::1", "fe80::1", "::ffff:127.0.0.1", "[::ffff:169.254.169.254]"])
+  for (const ip of ["::1", "[::1]", "::", "fc00::1", "fd12:3456::1", "fe80::1", "::ffff:127.0.0.1", "[::ffff:169.254.169.254]",
+    "::ffff:c0a8:101", "[::ffff:7f00:1]", "0:0:0:0:0:ffff:c0a8:0101", "::ffff:0:c0a8:101", "::7f00:1", "64:ff9b::c0a8:101", "2002:c0a8:101::1"])
     assert.equal(isPrivateAddress(ip), true, ip);
   assert.equal(isPrivateAddress("2606:4700:4700::1111"), false);
   assert.equal(isPrivateAddress("::ffff:8.8.8.8"), false);
+  assert.equal(isPrivateAddress("::ffff:808:808"), false);
 });
 
 test("a zone index does not hide a link-local address", () => {
@@ -47,6 +49,7 @@ test("a private destination is refused however the host is written", async () =>
   for (const url of [
     "http://127.0.0.1/",
     "http://[::1]/",
+    "http://[::ffff:192.168.1.1]/", // URL rewrites it to ::ffff:c0a8:101
     "http://169.254.169.254/latest/meta-data/",
     "http://172.17.0.1/",
     "http://0.0.0.0:8080/",

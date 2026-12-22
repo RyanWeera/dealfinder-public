@@ -10,6 +10,8 @@ export const maxDuration = 120;
  * Only values a page actually states are used; a field no page states stays "Not listed".
  */
 export async function POST(req: Request) {
+  // a web page on another site can post plain text here, but not JSON
+  if (!req.headers.get("content-type")?.startsWith("application/json")) return Response.json({ error: "Send JSON" }, { status: 415 });
   try {
     const body = await req.json();
     const title: string = String(body.title ?? "").slice(0, 200);

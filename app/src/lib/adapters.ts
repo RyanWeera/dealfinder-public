@@ -16,8 +16,11 @@ const UA = "DealScoutAU/0.1";
 
 /** Loopback, private, link-local (169.254.169.254 is the cloud metadata endpoint), CGNAT, multicast, reserved. */
 export function isPrivateAddress(ip: string): boolean {
-  const plain = ip.replace(/^\[|\]$/g, "").split("%")[0].toLowerCase();
-  const v4 = isIP(plain) === 4 ? plain : /^::ffff:(\d{1,3}(?:\.\d{1,3}){3})$/.exec(plain)?.[1];
+  const bare = ip.replace(/^\[|\]$/g, "").split("%")[0].toLowerCase();
+  // one spelling per IPv6 address: URL turns ::ffff:192.168.1.1 and 0:0:0:0:0:ffff:c0a8:101 into ::ffff:c0a8:101
+  const plain = isIP(bare) === 6 ? new URL(`http://[${bare}]`).hostname.slice(1, -1) : bare;
+  const mapped = /^::(?:ffff:(?:0:)?)?([0-9a-f]{1,4}):([0-9a-f]{1,4})$/.exec(plain)?.slice(1).map((h) => parseInt(h, 16));
+  const v4 = isIP(plain) === 4 ? plain : mapped?.map((h) => `${h >> 8}.${h & 255}`).join(".");
   if (v4) {
     const [a = 0, b = 0] = v4.split(".").map(Number);
     return (
@@ -28,7 +31,8 @@ export function isPrivateAddress(ip: string): boolean {
       (a === 100 && b >= 64 && b <= 127)
     );
   }
-  return plain === "::" || plain === "::1" || /^f[cd]/.test(plain) || /^fe[89ab]/.test(plain);
+  // 64:ff9b: (NAT64) and 2002: (6to4) also carry an IPv4 address inside
+  return plain === "::" || plain === "::1" || /^(64:ff9b|2002):/.test(plain) || /^f[cd]/.test(plain) || /^fe[89ab]/.test(plain);
 }
 
 /** Every address the host resolves to, or the literal itself when it is already an IP. */
@@ -241,7 +245,7 @@ async function amazon(r: Retailer, q: string): Promise<RawListing[]> {
       url: `https://${r.domain}/dp/${asin}`,
       priceAud: price,
       wasAud: Number.isFinite(was) && was > price ? was : undefined,
-      stock: /currently unavailable/i.test(text) ? "out_of_stock" : /only d+ left/i.test(text) ? "low_stock" : "in_stock",
+      stock: /currently unavailable/i.test(text) ? "out_of_stock" : /only \d+ left/i.test(text) ? "low_stock" : "in_stock",
       image: e.find("img.s-image").attr("src"),
     });
   });
@@ -340,7 +344,8 @@ export async function resolveUrl(url: string): Promise<ResolvedPage> {
   const prod = nodes.find((n) => ([] as string[]).concat(n["@type"] ?? []).includes("Product"));
   const offers: any[] = ([] as any[]).concat(prod?.offers ?? []).flatMap((o) => (o?.offers ? o.offers : [o]));
   const offer = offers.find((o) => /^AUD$/i.test(o?.priceCurrency ?? "") && Number.isFinite(parseFloat(o?.price ?? o?.lowPrice))) ?? offers[0];
-  const price = offer?.price ?? offer?.lowPrice;
+  // every price here is shown as AUD, so one in another currency is no price
+  const price = /^(AUD)?$/i.test(offer?.priceCurrency ?? "") ? (offer?.price ?? offer?.lowPrice) : undefined;
   const title = prod?.name ?? $('meta[property="og:title"]').attr("content") ?? $("title").text();
   if (!title) throw new Error("Could not read product title from page");
 
