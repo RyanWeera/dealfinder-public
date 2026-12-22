@@ -1,0 +1,27 @@
+{
+  "name": "dealscout-au",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000 -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -p 3000 -H 127.0.0.1",
+    "test": "tsx --test src/lib/*.test.ts"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "next": "16.4.5",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "undici": "7.30.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.13",
+    "@types/node": "22.10.0",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "postcss": "8.5.32",
+    "tailwindcss": "4.1.13",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2"
+  }
+}
