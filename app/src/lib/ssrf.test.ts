@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { assertPublicUrl, capBody, isPrivateAddress } from "./adapters";
+import { assertPublicUrl, isPrivateAddress } from "./adapters";
+import { capBody } from "./adapters";
 
 // Every assertion here is a rejection, so the suite needs no network and no public DNS.
 
@@ -57,4 +58,15 @@ test("a private destination is refused however the host is written", async () =>
     "http://2130706433/", // 127.0.0.1 in decimal; resolved, not pattern-matched
   ])
     await assert.rejects(assertPublicUrl(url), url);
+});
+
+test("a body over the byte limit is refused and its source is cancelled", async () => {
+  let cancelled = false;
+  const endless = new ReadableStream<Uint8Array>({
+    pull: (c) => c.enqueue(new Uint8Array(400)),
+    cancel: () => void (cancelled = true),
+  });
+  await assert.rejects(capBody(new Response(endless), 1000).text(), /Page too large/);
+  assert.equal(cancelled, true);
+  assert.equal(await capBody(new Response("ok"), 1000).text(), "ok");
 });
