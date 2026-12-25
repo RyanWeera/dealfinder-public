@@ -1,7 +1,40 @@
 @import "tailwindcss";
 
+/* Dark is the default. Light is a choice on the page, saved in the browser (data-theme="light"). */
+@custom-variant dark (&:where(:not([data-theme="light"] *)));
+
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
+  --bg: #0a0f17;
+  --surface: #121a26;
+  --sunken: #0e1520;
+  --line: #243044;
+  --line-strong: #34425a;
+  --ink: #e8edf5;
+  --muted: #97a3b6;
+  --accent: #10a37a;
+  --accent-ink: #04130e;
+  --accent-soft: #0f2a22;
+  --accent-soft-ink: #a7f3d0;
+  --hero: #16202f;
+  --hero-ink: #ffffff;
+  --hero-muted: #b4bfd0;
+  --hero-accent: #6ee7b7;
+  --hero-line: #2a3850;
+  --beat-bg: #0f2a22;
+  --beat-ink: #6ee7b7;
+  --match-bg: #14213d;
+  --match-ink: #93b4ff;
+  --none-bg: #1b2434;
+  --none-ink: #b4bfd0;
+  --unk-bg: #33280a;
+  --unk-ink: #fcd34d;
+  --danger-bg: #3a1414;
+  --danger-ink: #fca5a5;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
   --bg: #f4f5f7;
   --surface: #ffffff;
   --sunken: #f4f5f7;
@@ -28,37 +61,6 @@
   --unk-ink: #7a4b00;
   --danger-bg: #fde8e8;
   --danger-ink: #8a1c1c;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a0f17;
-    --surface: #121a26;
-    --sunken: #0e1520;
-    --line: #243044;
-    --line-strong: #34425a;
-    --ink: #e8edf5;
-    --muted: #97a3b6;
-    --accent: #10a37a;
-    --accent-ink: #04130e;
-    --accent-soft: #0f2a22;
-    --accent-soft-ink: #a7f3d0;
-    --hero: #16202f;
-    --hero-ink: #ffffff;
-    --hero-muted: #b4bfd0;
-    --hero-accent: #6ee7b7;
-    --hero-line: #2a3850;
-    --beat-bg: #0f2a22;
-    --beat-ink: #6ee7b7;
-    --match-bg: #14213d;
-    --match-ink: #93b4ff;
-    --none-bg: #1b2434;
-    --none-ink: #b4bfd0;
-    --unk-bg: #33280a;
-    --unk-ink: #fcd34d;
-    --danger-bg: #3a1414;
-    --danger-ink: #fca5a5;
-  }
 }
 
 @theme inline {

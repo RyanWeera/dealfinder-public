@@ -399,6 +399,27 @@ function CompareTable({
   );
 }
 
+/** The one colour choice: dark unless this browser saved light. */
+function Colours() {
+  const [light, setLight] = useState(false);
+  useEffect(() => setLight(document.documentElement.dataset.theme === "light"), []);
+  useEffect(() => document.querySelector("meta[name=theme-color]")?.setAttribute("content", light ? "#ffffff" : "#121a26"), [light]);
+  return (
+    <button
+      type="button"
+      className="rounded-lg border border-line-strong px-3 py-1.5 text-sm"
+      onClick={() => {
+        const next = light ? "dark" : "light";
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem("theme", next);
+        setLight(!light);
+      }}
+    >
+      Colours: {light ? "Light" : "Dark"}
+    </button>
+  );
+}
+
 export default function Home() {
   const [input, setInput] = useState("");
   const [scope, setScope] = useState<Scope>("market");
@@ -586,7 +607,10 @@ export default function Home() {
               DealScout <span className="font-medium text-muted">AU</span>
             </span>
           </div>
-          <p className="hidden text-sm text-muted sm:block">True-cost comparison for Australian shoppers</p>
+          <div className="flex items-center gap-4">
+            <p className="hidden text-sm text-muted sm:block">True-cost comparison for Australian shoppers</p>
+            <Colours />
+          </div>
         </div>
       </header>
 
