@@ -124,6 +124,17 @@ test("a page title is cut to 300 characters", async (t) => {
   assert.equal((await resolveUrl("http://1.1.1.1/p")).title.length, 300); // a literal address: no DNS, no network
 });
 
+test("JSON-LD ids and brand that are not strings are read as text or left out", async (t) => {
+  let ld: object = {};
+  t.mock.method(globalThis, "fetch", async () => new Response(`<script type="application/ld+json">${JSON.stringify({ "@type": "Product", name: "Thing", ...ld })}</script>`));
+  ld = { sku: 12345, brand: { name: 360 } };
+  const a = await resolveUrl("http://1.1.1.1/p");
+  assert.deepEqual([a.mpn, a.brand], ["12345", "360"]);
+  ld = { mpn: " ", sku: " AB-1 ", brand: { name: { "@value": "x" } } };
+  const b = await resolveUrl("http://1.1.1.1/p");
+  assert.deepEqual([b.mpn, b.brand], ["AB-1", undefined]);
+});
+
 test("the API answers only to local or allowed Host names, and not to other sites", () => {
   const call = (host: string, site?: string) =>
     proxy(new Request("http://x/api/geocode", { headers: { host, ...(site && { "sec-fetch-site": site }) } }))?.status;

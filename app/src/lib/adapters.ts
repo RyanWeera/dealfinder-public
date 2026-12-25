@@ -22,17 +22,19 @@ export function isPrivateAddress(ip: string): boolean {
   const mapped = /^::(?:ffff:(?:0:)?)?([0-9a-f]{1,4}):([0-9a-f]{1,4})$/.exec(plain)?.slice(1).map((h) => parseInt(h, 16));
   const v4 = isIP(plain) === 4 ? plain : mapped?.map((h) => `${h >> 8}.${h & 255}`).join(".");
   if (v4) {
-    const [a = 0, b = 0] = v4.split(".").map(Number);
+    const [a = 0, b = 0, c = 0] = v4.split(".").map(Number);
     return (
       a === 0 || a === 10 || a === 127 || a >= 224 ||
       (a === 169 && b === 254) ||
       (a === 172 && b >= 16 && b <= 31) ||
       (a === 192 && b === 168) ||
+      (a === 192 && b === 0 && c === 0) || // IETF protocol assignments
+      (a === 198 && (b === 18 || b === 19)) || // benchmarking
       (a === 100 && b >= 64 && b <= 127)
     );
   }
   // 64:ff9b: (NAT64) and 2002: (6to4) also carry an IPv4 address inside
-  return plain === "::" || plain === "::1" || /^(64:ff9b|2002):/.test(plain) || /^f[cd]/.test(plain) || /^fe[89ab]/.test(plain);
+  return plain === "::" || plain === "::1" || /^(64:ff9b|2002):/.test(plain) || /^f[cd]/.test(plain) || /^fe[89a-f]/.test(plain); // fe80::/10 link-local, fec0::/10 site-local
 }
 
 /** Every address the host resolves to, or the literal itself when it is already an IP. */
@@ -186,8 +188,9 @@ async function scorptec(r: Retailer, q: string): Promise<RawListing[]> {
   return out;
 }
 
-// ---- eBay AU Browse API (needs EBAY_CLIENT_ID / EBAY_CLIENT_SECRET) ----
+// ---- eBay AU ----
 let ebayTok: { v: string; exp: number } | undefined;
+/** Reads the public search results page; used when there are no API keys. */
 async function ebayHtml(r: Retailer, q: string): Promise<RawListing[]> {
   const url = `https://${r.domain}/sch/i.html?_nkw=${encodeURIComponent(q)}&LH_BIN=1&LH_ItemCondition=1000&_sop=15`;
   const html = await pageHtml(url, 15000);
@@ -213,6 +216,7 @@ async function ebayHtml(r: Retailer, q: string): Promise<RawListing[]> {
   return out.slice(0, 24);
 }
 
+/** Browse API (needs EBAY_CLIENT_ID / EBAY_CLIENT_SECRET). */
 async function ebay(r: Retailer, q: string): Promise<RawListing[]> {
   const id = process.env.EBAY_CLIENT_ID, secret = process.env.EBAY_CLIENT_SECRET;
   if (!id || !secret) return ebayHtml(r, q); // no API keys: scrape the results page
@@ -338,6 +342,9 @@ export interface ResolvedPage {
   url: string;
 }
 
+/** JSON-LD values can be numbers or objects: keep trimmed text only, empty counts as missing. */
+const ldText = (v: unknown) => (typeof v === "string" || typeof v === "number" ? String(v).trim() || undefined : undefined);
+
 export async function resolveUrl(url: string): Promise<ResolvedPage> {
   const u = new URL(url);
   await assertPublicUrl(u.toString());
@@ -392,8 +399,8 @@ export async function resolveUrl(url: string): Promise<ResolvedPage> {
 
   return {
     title: String(title).trim().slice(0, 300), // a page sets this, and some title regexes are quadratic
-    brand: typeof prod?.brand === "string" ? prod.brand : prod?.brand?.name,
-    mpn: prod?.mpn ?? prod?.sku,
+    brand: ldText(prod?.brand?.name ?? prod?.brand),
+    mpn: ldText(prod?.mpn) ?? ldText(prod?.sku),
     gtin: prod?.gtin13 ?? prod?.gtin ?? prod?.gtin12,
     priceAud: price ? money(String(price)) : undefined,
     stock,

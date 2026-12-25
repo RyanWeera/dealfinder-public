@@ -37,7 +37,7 @@ export interface UncheckedRetailer {
 
 export interface CompareOutput {
   query: { text: string; searchQuery: string; fingerprint: Fingerprint; source?: ResolvedPage };
-  best?: { retailerId: string; name: string; effectiveAud: number; headline: string; steps: string[] };
+  best?: { retailerId: string; url: string; name: string; effectiveAud: number; headline: string; steps: string[] };
   results: Array<Quote & { retailerName: string; tier: Tier; priceMatch: PriceMatch; claimScript: string | null; deEmphasised: boolean }>;
   similar: Array<{ retailerId: string; name: string; title: string; url: string; priceAud: number; diff: Diff[] }>;
   unchecked: UncheckedRetailer[];
@@ -283,6 +283,7 @@ export async function compare(input: CompareInput): Promise<CompareOutput> {
     if (top.breakdown.loyaltyAud) steps.push(`Scan loyalty card (worth ~$${(top.breakdown.loyaltyAud * f).toFixed(2)}).`);
     best = {
       retailerId: top.retailerId,
+      url: top.listing.url,
       name: top.retailerName,
       effectiveAud: top.effectiveAud,
       headline: `$${top.effectiveAud.toFixed(2)} true cost at ${top.retailerName}`,
@@ -317,7 +318,7 @@ export async function compare(input: CompareInput): Promise<CompareOutput> {
   ];
 
   if (prefs.inStockOnly && notStocked) notes.push(`${notStocked} matching listing(s) hidden: backorder, out of stock or stock unknown.`);
-  notes.push("Prices and policies marked estimate come from a hand-maintained registry - confirm before buying.");
+  notes.push("Prices and policies marked estimate come from a registry made by a script - confirm before buying.");
   const uncheckedOut = prefs.pickupOnly && loc ? unchecked.filter((u) => u.pickup) : unchecked;
   return { query: { text, searchQuery, fingerprint: want, source }, best, results, similar, unchecked: uncheckedOut, local, history, specs, specSource: specPage?.url, location, notes };
 }

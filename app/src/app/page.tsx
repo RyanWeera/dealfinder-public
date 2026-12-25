@@ -298,14 +298,14 @@ function CompareTable({
         {row(
           "Sticker price",
           items.map((s) => {
-            const q = s.data.results.find((r) => r.retailerId === s.data.best?.retailerId);
+            const q = s.data.results.find((r) => r.listing.url === s.data.best?.url);
             return q ? <span className="num">{aud(q.breakdown.stickerAud)}</span> : undefined;
           }),
         )}
         {row(
           "You save",
           items.map((s) => {
-            const q = s.data.results.find((r) => r.retailerId === s.data.best?.retailerId);
+            const q = s.data.results.find((r) => r.listing.url === s.data.best?.url);
             const v = q ? q.breakdown.stickerAud - q.effectiveAud : 0;
             return q ? <span className="num">{v > 0.5 ? aud(v) : "-"}</span> : undefined;
           }),
@@ -313,18 +313,18 @@ function CompareTable({
         {row(
           "Price match there",
           items.map((s) => {
-            const q = s.data.results.find((r) => r.retailerId === s.data.best?.retailerId);
+            const q = s.data.results.find((r) => r.listing.url === s.data.best?.url);
             return q ? <MatchBadge pm={q.priceMatch} /> : undefined;
           }),
         )}
         {row(
           "Stock",
-          items.map((s) => s.data.results.find((r) => r.retailerId === s.data.best?.retailerId)?.listing.stock.replace("_", " ")),
+          items.map((s) => s.data.results.find((r) => r.listing.url === s.data.best?.url)?.listing.stock.replace("_", " ")),
         )}
         {row(
           "Nearest pickup",
           items.map((s) => {
-            const p = s.data.results.find((r) => r.retailerId === s.data.best?.retailerId)?.pickup;
+            const p = s.data.results.find((r) => r.listing.url === s.data.best?.url)?.pickup;
             return p ? `${p.name}, ${p.driveMin} min` : undefined;
           }),
         )}
@@ -334,7 +334,7 @@ function CompareTable({
           items.map((s) => (
             <ul key={s.label} className="space-y-0.5">
               {s.data.results.slice(0, 4).map((r) => (
-                <li key={r.retailerId} className="flex justify-between gap-2">
+                <li key={r.listing.url} className="flex justify-between gap-2">
                   <span className="truncate">{r.retailerName}</span>
                   <span className="num">{aud(r.effectiveAud)}</span>
                 </li>
@@ -589,7 +589,7 @@ export default function Home() {
   const results = data?.results.filter((r) => !onlyMatch || isMatch(r.priceMatch.kind)) ?? [];
   const unchecked = data?.unchecked.filter((r) => !onlyMatch || isMatch(r.priceMatch.kind)) ?? [];
   const best = data?.best;
-  const topQuote = best && data ? data.results.find((r) => r.retailerId === best.retailerId) : undefined;
+  const topQuote = best && data ? data.results.find((r) => r.listing.url === best.url) : undefined;
   const saving = topQuote ? Math.max(0, topQuote.breakdown.stickerAud - topQuote.effectiveAud) : 0;
 
   return (

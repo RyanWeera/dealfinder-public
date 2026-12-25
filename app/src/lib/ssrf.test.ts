@@ -18,18 +18,21 @@ test("private, loopback, link-local and reserved IPv4 are refused", () => {
     "169.254.169.254", // cloud metadata
     "100.64.0.1", // CGNAT
     "224.0.0.1",
+    "198.18.0.1",
+    "198.19.255.255",
+    "192.0.0.1",
     "255.255.255.255",
   ])
     assert.equal(isPrivateAddress(ip), true, ip);
 });
 
 test("public IPv4 is allowed, including addresses next to private ranges", () => {
-  for (const ip of ["1.1.1.1", "8.8.8.8", "172.15.0.1", "172.32.0.1", "192.167.1.1", "100.63.0.1", "169.253.0.1"])
+  for (const ip of ["1.1.1.1", "8.8.8.8", "172.15.0.1", "172.32.0.1", "192.167.1.1", "100.63.0.1", "169.253.0.1", "198.17.0.1", "198.20.0.1", "192.0.1.1"])
     assert.equal(isPrivateAddress(ip), false, ip);
 });
 
 test("IPv6 loopback and unique-local are refused, in every spelling", () => {
-  for (const ip of ["::1", "[::1]", "::", "fc00::1", "fd12:3456::1", "fe80::1", "::ffff:127.0.0.1", "[::ffff:169.254.169.254]",
+  for (const ip of ["::1", "[::1]", "::", "fc00::1", "fd12:3456::1", "fe80::1", "fec0::1", "feff::1", "::ffff:127.0.0.1", "[::ffff:169.254.169.254]",
     "::ffff:c0a8:101", "[::ffff:7f00:1]", "0:0:0:0:0:ffff:c0a8:0101", "::ffff:0:c0a8:101", "::7f00:1", "64:ff9b::c0a8:101", "2002:c0a8:101::1"])
     assert.equal(isPrivateAddress(ip), true, ip);
   assert.equal(isPrivateAddress("2606:4700:4700::1111"), false);
