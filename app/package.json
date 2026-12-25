@@ -15,13 +15,17 @@
     "undici": "7.30.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.1.13",
+    "@tailwindcss/postcss": "4.1.15",
     "@types/node": "22.10.0",
     "@types/react": "19.1.12",
     "@types/react-dom": "19.1.9",
     "postcss": "8.5.32",
-    "tailwindcss": "4.1.13",
+    "tailwindcss": "4.1.15",
     "tsx": "4.20.5",
     "typescript": "5.9.2"
+  },
+  "overrides": {
+    "css-what": "8.1.0",
+    "parse5": "8.1.1"
   }
 }

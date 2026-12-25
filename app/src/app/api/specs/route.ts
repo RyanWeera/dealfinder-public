@@ -1,6 +1,7 @@
 import { resolveUrl } from "@/lib/adapters";
 import { extractSpecs, type SpecItem } from "@/lib/specs";
 import { manufacturerPages } from "@/lib/manufacturer";
+import { rateLimited } from "@/lib/ratelimit";
 
 export const runtime = "nodejs";
 export const maxDuration = 120;
@@ -10,6 +11,8 @@ export const maxDuration = 120;
  * Only values a page actually states are used; a field no page states stays "Not listed".
  */
 export async function POST(req: Request) {
+  const busy = rateLimited("specs");
+  if (busy) return busy;
   // a web page on another site can post plain text here, but not JSON
   if (!req.headers.get("content-type")?.startsWith("application/json")) return Response.json({ error: "Send JSON" }, { status: 415 });
   try {

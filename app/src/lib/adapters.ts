@@ -75,6 +75,21 @@ type FetchInit = RequestInit & { dispatcher?: Agent };
 
 const REDIRECT = new Set([301, 302, 303, 307, 308]);
 const MAX_HOPS = 5;
+const MAX_PAGE_BYTES = 5 * 1024 * 1024;
+
+/** Stops reading a body past `max` bytes, counted after decompression. */
+export function capBody(res: Response, max = MAX_PAGE_BYTES): Response {
+  if (!res.body) return res;
+  let size = 0;
+  const count = new TransformStream<Uint8Array, Uint8Array>({
+    transform(chunk, out) {
+      size += chunk.byteLength;
+      if (size > max) throw new Error("Page too large");
+      out.enqueue(chunk);
+    },
+  });
+  return new Response(res.body.pipeThrough(count), res);
+}
 
 async function get(url: string, init: RequestInit = {}, ms = 10000, retry = true): Promise<Response> {
   let target = url;
@@ -110,7 +125,7 @@ async function get(url: string, init: RequestInit = {}, ms = 10000, retry = true
       continue;
     }
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return res;
+    return capBody(res);
   }
 }
 

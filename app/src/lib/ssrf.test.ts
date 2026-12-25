@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { assertPublicUrl, isPrivateAddress } from "./adapters";
+import { assertPublicUrl, capBody, isPrivateAddress } from "./adapters";
 
 // Every assertion here is a rejection, so the suite needs no network and no public DNS.
 
