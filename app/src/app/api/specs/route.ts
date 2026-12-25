@@ -11,8 +11,6 @@ export const maxDuration = 120;
  * Only values a page actually states are used; a field no page states stays "Not listed".
  */
 export async function POST(req: Request) {
-  const busy = rateLimited("specs");
-  if (busy) return busy;
   // a web page on another site can post plain text here, but not JSON
   if (!req.headers.get("content-type")?.startsWith("application/json")) return Response.json({ error: "Send JSON" }, { status: 415 });
   try {
@@ -22,6 +20,8 @@ export async function POST(req: Request) {
     const urls: string[] = (Array.isArray(body.urls) ? body.urls : [])
       .filter((u: unknown): u is string => typeof u === "string" && /^https?:\/\//i.test(u))
       .slice(0, 8);
+    const busy = rateLimited("specs");
+    if (busy) return busy;
     // the maker's own store has the fullest spec list; read it first
     const maker = await Promise.race([
       manufacturerPages(

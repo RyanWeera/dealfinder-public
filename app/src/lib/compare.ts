@@ -155,7 +155,7 @@ export async function compare(input: CompareInput): Promise<CompareOutput> {
     } else unchecked.push(mk(r, searchQuery, `Live check failed (${s.reason?.message ?? "error"})`));
   });
   for (const r of pool) {
-    if (!live.includes(r)) unchecked.push(mk(r, searchQuery, r.adapter === "ebay" ? "Needs eBay API keys" : "No price reader for this store yet - open the search link"));
+    if (!live.includes(r)) unchecked.push(mk(r, searchQuery, "No price reader for this store yet - open the search link"));
   }
 
   // nearest in-range store per retailer

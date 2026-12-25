@@ -391,7 +391,7 @@ export async function resolveUrl(url: string): Promise<ResolvedPage> {
   const img = ([] as any[]).concat(prod?.image ?? $('meta[property="og:image"]').attr("content") ?? [])[0];
 
   return {
-    title: String(title).trim(),
+    title: String(title).trim().slice(0, 300), // a page sets this, and some title regexes are quadratic
     brand: typeof prod?.brand === "string" ? prod.brand : prod?.brand?.name,
     mpn: prod?.mpn ?? prod?.sku,
     gtin: prod?.gtin13 ?? prod?.gtin ?? prod?.gtin12,

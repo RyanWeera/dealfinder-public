@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { lookalike, matchListing, matchLookalike, parseFingerprint } from "./fingerprint";
 import { priceAll } from "./pricing";
+import { resolveUrl } from "./adapters";
+import { proxy } from "../proxy";
 import type { Prefs, Retailer } from "./types";
 import registry from "../data/retailers.json";
 
@@ -115,4 +117,20 @@ test("look-alike: page description gives garment + style; similar tees pass, oth
   assert.equal(matchLookalike(w, "Cargo Shorts").kind, "rejected");
   assert.equal(matchLookalike(w, "T-Shirt Hanger").kind, "rejected");
   assert.ok(matchLookalike(w, "Boxy T-Shirt").confidence < 85);
+});
+
+test("a page title is cut to 300 characters", async (t) => {
+  t.mock.method(globalThis, "fetch", async () => new Response(`<title>${"a -".repeat(1000)}</title>`));
+  assert.equal((await resolveUrl("http://1.1.1.1/p")).title.length, 300); // a literal address: no DNS, no network
+});
+
+test("the API answers only to local or allowed Host names, and not to other sites", () => {
+  const call = (host: string, site?: string) =>
+    proxy(new Request("http://x/api/geocode", { headers: { host, ...(site && { "sec-fetch-site": site }) } }))?.status;
+  process.env.ALLOWED_HOSTS = "my-box";
+  for (const host of ["localhost:3000", "127.0.0.1", "my-box:3000"]) assert.equal(call(host), undefined, host);
+  for (const host of ["evil.example", "localhost.evil.example:3000", ""]) assert.equal(call(host), 403, host);
+  assert.equal(call("localhost", "same-origin"), undefined);
+  assert.equal(call("localhost", "cross-site"), 403);
+  delete process.env.ALLOWED_HOSTS;
 });
